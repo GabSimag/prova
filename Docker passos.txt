@@ -1,0 +1,24 @@
+Colar a pasta DW2 no C: de preferência ou pasta de seu usuário.
+
+1.	Abra a pasta DW2 no Visual Studio Code .
+2.	No terminal do VScode Execute:
+docker-compose up -d --build.
+3.	Aguarde a inicialização.
+
+
+Como Testar:
+
+Como testar
+Site: Acesse http://localhost (vai mostrar os arquivos da pasta src).
+	phpMyAdmin: Acesse http://localhost:8888.
+o	Servidor: db
+o	Usuário: root
+o	Senha: root_password (definida no compose).
+•	Persistência: Verifique se a pasta mysql-data foi criada e preenchida. Se você derrubar o Docker (docker-compose down) e subir novamente, seus dados estarão lá.
+
+
+Para encerrar:
+docker-compose down
+
+Para Subir:
+docker-compose up

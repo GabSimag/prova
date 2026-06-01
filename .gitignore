@@ -1,0 +1,20 @@
+# Ignora tudo dentro de src
+src/*
+
+# Libera somente a pasta Prova
+!src/Prova/
+!src/Prova/**
+
+# Ignora banco docker
+mysql-data/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Variáveis de ambiente
+.env
+.env.*
